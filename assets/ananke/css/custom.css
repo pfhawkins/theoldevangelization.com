@@ -61,6 +61,16 @@ header.cover .tc-l > div.f1-l {
 .md-heading-level-5 { font-size: 0.83em; margin: 1.67em 0; font-weight: 700; }
 .md-heading-level-6 { font-size: 0.67em; margin: 2.33em 0; font-weight: 700; }
 
+/* Card titles are <h2> (previously <h1>): keep the browser-default h1 margins
+   they had before, so the card layout is pixel-identical. */
+.card-title {
+  margin-top: 0.67em;
+  margin-bottom: 0.67em;
+}
+.card-title-image {
+  margin-bottom: 0.67em;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .link,
   .link-transition {
