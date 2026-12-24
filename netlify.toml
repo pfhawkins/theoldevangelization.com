@@ -1,0 +1,9 @@
+[build]
+  command = "hugo --gc"
+  publish = "public"
+
+[build.environment]
+  # Ananke v2.25.0 requires Hugo >= 0.160.0; this matches the version the site
+  # is built and tested with locally. Netlify uses a very old default otherwise.
+  HUGO_VERSION = "0.173.0"
+  HUGO_ENV = "production"
