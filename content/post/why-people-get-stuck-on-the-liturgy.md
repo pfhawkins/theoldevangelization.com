@@ -2,6 +2,7 @@
 author = ""
 date = "2019-02-24T11:00:00-05:00"
 featured_image = "/images/Adriaen-Ysenbrandt-The-Mass-of-Saint-Gregory-the-Great.jpg"
+featured_image_alt = "Adriaen Ysenbrandt's painting 'The Mass of Saint Gregory': the pope kneels before an altar as the Man of Sorrows appears above it"
 tags = ["Mass", "liturgy"]
 title = "Why People Get Stuck On The Liturgy"
 

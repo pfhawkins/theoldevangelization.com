@@ -2,6 +2,7 @@
 author = ""
 date = "2019-06-25T06:00:00-04:00"
 featured_image = "/images/empty-pews.jpg"
+featured_image_alt = "A view from the balcony of a mostly empty church with red carpet and wooden pews, looking toward a simple altar"
 tags = []
 title = "The Fruits of Vatican II"
 

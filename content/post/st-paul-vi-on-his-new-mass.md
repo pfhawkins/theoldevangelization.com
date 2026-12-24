@@ -2,6 +2,7 @@
 author = ""
 date = "2019-07-10T09:00:00-04:00"
 featured_image = "/images/2016/02/paul-vi-and-jpi.jpg"
+featured_image_alt = "Pope St. Paul VI in red vestments walks on a red carpet outside St. Mark's Basilica in Venice, beside a cardinal in red and an attendant holding a book"
 tags = []
 title = "St. Paul VI On His New Mass"
 

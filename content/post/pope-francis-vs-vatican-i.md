@@ -2,6 +2,7 @@
 author = ""
 date = "2019-05-17T18:00:00-04:00"
 featured_image = "/images/pope-francis-heretical.jpg"
+featured_image_alt = "Video still of Pope Francis gesturing with both hands, subtitled 'or even heretical, perhaps.'"
 tags = ["Pope Francis", "Vatican I"]
 title = "Pope Francis vs. Vatican I"
 
