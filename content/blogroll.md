@@ -6,6 +6,7 @@ featured_image = "/images/great-isaiah-scroll-gold.jpg"
 image = "/images/great-isaiah-scroll-gold.jpg"
 slug = "blogroll"
 title = "Blogroll"
+layout = "prose"
 
 +++
 * [Sermonry](https://sermonry.com "Sermonry")

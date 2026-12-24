@@ -2,6 +2,7 @@
 slug = "contact"
 draft = false
 title = "Contact"
+layout = "prose"
 date = 2016-02-29T17:23:49-05:00
 author = "P.F. Hawkins"
 description = ""
