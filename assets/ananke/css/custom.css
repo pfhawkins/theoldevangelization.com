@@ -4,7 +4,7 @@
  */
 
 /* Section label above article titles was dark text, not a blue link. */
-aside.instapaper_ignoref a {
+.instapaper_ignoref a {
   color: inherit;
 }
 
@@ -24,4 +24,54 @@ header.cover .tc-l > div.f1-l {
 /* Hyphenation of post content is new in the upgraded theme. */
 .hyphenate {
   hyphens: manual;
+}
+
+/*
+ * Accessibility
+ */
+
+/* Follow icons sit on the black header/footer (10.8:1), but share icons sit
+   on the light page background where the theme's #bababa is only 1.76:1.
+   Darken icons inside <main> to meet the 3:1 non-text contrast minimum
+   (4.4:1 on the near-white page background). Hover colours still apply. */
+main .ananke-socials a {
+  color: #6b7280;
+}
+
+/* Skip link: visible only while focused (see hooks/body-start.html). */
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -100%;
+  z-index: 1000;
+  padding: 0.75rem 1rem;
+  background: #ffffff;
+  color: #00449e;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+/* The target of the skip link should not show a focus ring. */
+#main-content:focus {
+  outline: none;
+}
+
+/* The theme's content pages use browser-default heading sizes. Headings whose
+   semantic level is adjusted by the heading render hook keep the original
+   level's size and margins (see layouts/_markup/render-heading.html). */
+.md-heading-level-1 { font-size: 2em; margin: 0.67em 0; font-weight: 700; }
+.md-heading-level-2 { font-size: 1.5em; margin: 0.83em 0; font-weight: 700; }
+.md-heading-level-3 { font-size: 1.17em; margin: 1em 0; font-weight: 700; }
+.md-heading-level-4 { font-size: 1em; margin: 1.33em 0; font-weight: 700; }
+.md-heading-level-5 { font-size: 0.83em; margin: 1.67em 0; font-weight: 700; }
+.md-heading-level-6 { font-size: 0.67em; margin: 2.33em 0; font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) {
+  .link,
+  .link-transition {
+    transition: none;
+  }
 }

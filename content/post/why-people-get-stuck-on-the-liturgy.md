@@ -26,4 +26,4 @@ And if you find yourself in an online discussion and someone brings liturgy up f
 * Virtue is forged by good habits. Vice is forged by evil ones. Why  habituate ourselves to vicious liturgy?
 * Fixing the liturgy of the Latin Rite won't fix all of the Church's problems. But it is a fundamental problem in dire need of fixing. And it affects all aspects of Church life.
 
-![](/images/missa-requiem.jpg)
+![A priest in black vestments offers Mass at an altar flanked by two servers, in front of an ornate gilded reredos](/images/missa-requiem.jpg)

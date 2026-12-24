@@ -1,0 +1,13 @@
+{{- /*
+  Heading render hook: keeps the document outline free of skipped levels.
+
+  Every page title renders as <h1>, so content headings must start at <h2>.
+  Posts written with only h3/h4 headings are shifted up to start at h2; the
+  original level is kept in a class so the visual size and margins do not
+  change (see assets/ananke/css/custom.css, .md-heading-level-*).
+*/ -}}
+{{- $firstHeading := collections.First 1 (findRE "(?m)^(#{1,6})[ \t]" .Page.RawContent) -}}
+{{- $firstLevel := len (strings.TrimSpace (delimit $firstHeading "")) -}}
+{{- $shift := sub (math.Max 2 $firstLevel) 2 -}}
+{{- $level := int (math.Max 2 (sub .Level $shift)) -}}
+<h{{ $level }} id="{{ .Anchor }}" class="md-heading-level-{{ .Level }}"{{- range $k, $v := .Attributes }}{{- if and $v (ne $k "id") }} {{ $k }}="{{ $v }}"{{ end }}{{ end }}>{{ .Text }}</h{{ $level }}>

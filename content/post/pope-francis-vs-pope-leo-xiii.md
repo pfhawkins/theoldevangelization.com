@@ -18,4 +18,4 @@ Pope Francis_,_ [_A Document on Human Fraternity for World Peace and Living Toge
 
 Pope Leo XIII, [_Immortale Dei_](http://w2.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_01111885_immortale-dei.html "Immortale Dei")
 
-![](/images/leoxiii.jpeg)
+![Black-and-white portrait of Pope Leo XIII seated in an ornate chair](/images/leoxiii.jpeg)

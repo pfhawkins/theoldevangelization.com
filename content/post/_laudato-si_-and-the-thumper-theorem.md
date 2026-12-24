@@ -11,7 +11,7 @@ featured_image = "/images/2015/Jun/thumper.jpg"
 
 In the 1942 Disney animated film _Bambi_, the mother of Thumper makes sure the following lesson is instilled in her son:
 
-<iframe width="420" height="315" src="https://www.youtube.com/embed/I71cY9Ysy5U" frameborder="0" allowfullscreen></iframe>
+<iframe width="420" height="315" src="https://www.youtube.com/embed/I71cY9Ysy5U" title="YouTube video: Bambi - Thumper's mother's lesson" frameborder="0" allowfullscreen></iframe>
 
 > If you can't say something nice, don't say nothing at all.
 

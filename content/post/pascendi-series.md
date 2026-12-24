@@ -47,4 +47,4 @@ Below, please find a series of posts on this site on the encyclical [*Pascendi D
 
 If you find any errors in this series or have any questions regarding it, please contact the author via email at <correspondence@theoldevangelization.com>.
 
-![](https://upload.wikimedia.org/wikipedia/commons/1/10/Descent_of_the_Modernists,_E._J._Pace,_Christian_Cartoons,_1922.jpg)
+![Puck cartoon "The Descent of the Modernists": a man descends a staircase labeled Christianity, Bible Not Infallible, Man Not Made in God's Image, No Miracles, No Virgin Birth, No Deity, No Atonement, No Resurrection, Agnosticism and Atheism](/images/descent-of-the-modernists.jpg)

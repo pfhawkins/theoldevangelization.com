@@ -26,4 +26,4 @@ Once a week, every Monday, I intend to bring you just a few links a week on the 
 
 Subscription is completely free. You can unsubscribe at any time. Your email address will be kept in complete confidence. I will not spam you; the service I am using to manage the newsletter will not let me send more than one email a week.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/wlMwc1c0HRQ" frameborder="0" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wlMwc1c0HRQ" title="YouTube video: &quot;Your ideas are intriguing to me and I wish to subscribe to your newsletter&quot;" frameborder="0" allowfullscreen></iframe>

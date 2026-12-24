@@ -48,22 +48,28 @@ rssLimit = 5
     username = "evangelizare"
 
   [params.ananke.social.networks.x-twitter]
-    color = "#1d9bf0"
+    # X blue, dark enough for 3:1 on light share rows and visible on black.
+    color = "#1a8cd8"
 
 [permalinks]
   post = "/:slug/"
 
+# Trailing slashes let Hugo match the menu entries to the current page so the
+# theme can emit aria-current="page" (see func/header/GetMenuCurrent.html).
 [[menu.main]]
   name = "About"
   identifier = "about"
-  url = "/about"
+  pageRef = "/about"
+  url = "/about/"
 
 [[menu.main]]
   name = "Blogroll"
   identifier = "blogroll"
-  url = "/blogroll"
+  pageRef = "/blogroll"
+  url = "/blogroll/"
 
 [[menu.main]]
   name = "Pascendi/Modernism"
   identifier = "pascendi"
-  url = "/pascendi-series"
+  pageRef = "/post/pascendi-series"
+  url = "/pascendi-series/"

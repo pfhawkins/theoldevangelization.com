@@ -26,4 +26,4 @@ title = "Pope Francis vs. Vatican I"
 
 —Pope Francis, [Public Address to the International Union of Superiors General](https://twitter.com/CatholicSat/status/1126800009847087105 "Pope Francis addresses the International Union of Superiors General")
 
-![](/images/francisquote.jpg)
+![Graphic titled "Dogmas Can't Change: A Quick Historical Refresher", contrasting the First Vatican Council's 1870 definitions with statements by Pope Francis on May 10, 2019](/images/francisquote.jpg)

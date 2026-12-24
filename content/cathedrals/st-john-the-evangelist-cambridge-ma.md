@@ -22,7 +22,7 @@ A shortage of Dominican sisters resulted in a need for lay teachers in 1956. Lat
 
 ![New building, after fire.](/images/1280px-St._John_the_Evangelist_R.C._Church_North_Cambridge_Massachusetts.jpg "St. John the Evangelist")
 
-![](/images/800px-St._John's_interior_98.JPG)
+![Interior of St. John the Evangelist Church after its 1998 renovation: marble high altar, stained-glass windows and the inscription "And the Word was made flesh and came to dwell among us"](/images/800px-St._John's_interior_98.JPG)
 
 All information can be found on the parish website [http://www.stjohncambridge.org/Parish-History](http://www.stjohncambridge.org/Parish-History "St. John Cambridge Website")
 

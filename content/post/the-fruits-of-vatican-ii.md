@@ -6,7 +6,7 @@ tags = []
 title = "The Fruits of Vatican II"
 
 +++
-![](/images/vatican-II-fruits.png)
+![Infographic "The Achievements of Vatican II & the New Roman Rite": goals of the renewal, a timeline of changes from 1968 to 2018, and 1970 versus 2018 statistics for Catholics, baptisms, ordinations, priests, sisters, weddings and Mass attendance](/images/vatican-II-fruits.png)
 
 Sources: 
 

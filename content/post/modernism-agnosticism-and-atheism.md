@@ -30,7 +30,7 @@ I have tried to quote sparingly from the encyclical, as it tends to be difficult
 
 With this sublime segue, Pope Saint Pius X strikes right at the heart of the matter: Modernism leads directly to “atheism and the absence of all religion”. This progression is illustrated in a cartoon from 1922:
 
-![](https://upload.wikimedia.org/wikipedia/commons/1/10/Descent_of_the_Modernists,_E._J._Pace,_Christian_Cartoons,_1922.jpg)
+![Puck cartoon "The Descent of the Modernists": a man descends a staircase labeled Christianity, Bible Not Infallible, Man Not Made in God's Image, No Miracles, No Virgin Birth, No Deity, No Atonement, No Resurrection, Agnosticism and Atheism](/images/descent-of-the-modernists.jpg)
 
 None of the beliefs, tactics, or arguments of the Modernists can keep them from pantheism and atheism.
 
