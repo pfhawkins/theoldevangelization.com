@@ -22,4 +22,4 @@ Pope St. Paul VI, [Address to a General Audience, November 26, 1969](https://web
 
 Pope St. Paul VI, [Address to a General Audience, November 19, 1969](https://web.archive.org/web/20180819092840/https://www.ewtn.com/library/PAPALDOC/P6601119.HTM "Address to a General Audience, November 19, 1969")
 
-![](/images/NewMass - NotreDame.jpg)
+![](/images/NewMass%20-%20NotreDame.jpg)
