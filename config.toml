@@ -56,11 +56,6 @@ rssLimit = 5
   url = "/about"
 
 [[menu.main]]
-  name = "Cathedrals"
-  identifier = "cathedrals"
-  url = "/cathedrals"
-
-[[menu.main]]
   name = "Blogroll"
   identifier = "blogroll"
   url = "/blogroll"
