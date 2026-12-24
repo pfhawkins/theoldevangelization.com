@@ -8,12 +8,6 @@
   color: inherit;
 }
 
-/* Featured-image headers were aligned to the top of the image (bg-top),
-   not centered. */
-header.cover {
-  background-position: top;
-}
-
 /* The page title in the header was an <h1>, whose default top margin added
    space above the title in the previous theme. The new theme renders it as a
    <div>; restore the same offset and header height. */
