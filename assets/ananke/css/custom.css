@@ -71,6 +71,20 @@ header.cover .tc-l > div.f1-l {
   margin-bottom: 0.67em;
 }
 
+/* Homepage section headings and "More" links are h2/h3 under the single h1
+   (the site title). These rules reproduce the browser-default h1/h2 sizing
+   and margins they had before, so the page renders identically. */
+.recent-heading {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+.more-heading {
+  margin: 0.67em 0;
+}
+.more-link {
+  margin-top: 0.83em;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .link,
   .link-transition {

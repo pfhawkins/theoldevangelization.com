@@ -27,9 +27,9 @@
       {{/* Site override: restore the "Recent Posts" heading of the previous theme version. */}}
       {{- $main_sections := compare.Conditional (reflect.IsSlice $mainSections) $mainSections (collections.Slice $mainSections) -}}
       {{- with $.Site.GetPage (fmt.Printf "/%s" (index $main_sections 0)) }}
-        <h1 class="flex-none">
+        <h2 class="flex-none recent-heading">
           {{ $.Param "recent_copy" | compare.Default (lang.Translate "recentTitle" .) }}
-        </h1>
+        </h2>
       {{- end }}
 
       {{ $n_posts := $.Param "recent_posts_number" | compare.Default 3 }}
@@ -45,14 +45,14 @@
 
       {{ if compare.Ge $section_count (math.Add $n_posts 1) }}
         <section class="w-100">
-          <h1 class="f3">{{ lang.Translate "more" }}</h1>
+          <h2 class="f3 more-heading">{{ lang.Translate "more" }}</h2>
           {{/* Now, range through the next four after the initial $n_posts items. Nest the requirements, "after" then "first" on the outside */}}
           {{ range (collections.First 4 (collections.After $n_posts $section))  }}
-            <h2 class="f5 fw4 mb4 dib {{ compare.Conditional (compare.Eq $.Site.Language.Direction "rtl") "ml3" "mr3" }}">
+            <h3 class="f5 fw4 mb4 dib more-link {{ compare.Conditional (compare.Eq $.Site.Language.Direction "rtl") "ml3" "mr3" }}">
               <a href="{{ .RelPermalink }}" class="link black dim">
                 {{ .Title }}
               </a>
-            </h2>
+            </h3>
           {{ end }}
           {{/* One link to each main section that has posts. mainSections can be a string. */}}
           <p>
