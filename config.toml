@@ -14,6 +14,11 @@ rssLimit = 5
 [pagination]
   pagerSize = 18
 
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
 [sitemap]
   changefreq = "monthly"
   priority = 0.5
