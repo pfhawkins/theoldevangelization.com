@@ -1,16 +1,18 @@
 title = "The Old Evangelization"
 baseURL = "https://theoldevangelization.com"
-languageCode = "en-us"
+locale = "en-us"
 theme = "ananke"
 themesDir = "./themes"
 
 #MetaDataFormat = "yaml"
 DefaultContentLanguage = "en"
 #SectionPagesMenu = "main"
-Paginate = 18
 googleAnalytics = "UA-40425246-1"
 enableRobotsTXT = true
 rssLimit = 5
+
+[pagination]
+  pagerSize = 18
 
 [sitemap]
   changefreq = "monthly"
