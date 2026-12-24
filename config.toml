@@ -39,7 +39,7 @@ rssLimit = 5
     networks = ["facebook", "x-twitter"]
 
   [params.ananke.social.share]
-    networks = ["facebook", "x-twitter"]
+    disable_share = true
 
   [params.ananke.social.facebook]
     username = "TheOldEvangelization"
@@ -48,7 +48,7 @@ rssLimit = 5
     username = "evangelizare"
 
   [params.ananke.social.networks.x-twitter]
-    # X blue, dark enough for 3:1 on light share rows and visible on black.
+    # X blue, visible against the black header/footer on hover.
     color = "#1a8cd8"
 
 [permalinks]

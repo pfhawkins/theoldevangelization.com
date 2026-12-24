@@ -30,14 +30,6 @@ header.cover .tc-l > div.f1-l {
  * Accessibility
  */
 
-/* Follow icons sit on the black header/footer (10.8:1), but share icons sit
-   on the light page background where the theme's #bababa is only 1.76:1.
-   Darken icons inside <main> to meet the 3:1 non-text contrast minimum
-   (4.4:1 on the near-white page background). Hover colours still apply. */
-main .ananke-socials a {
-  color: #6b7280;
-}
-
 /* Skip link: visible only while focused (see hooks/body-start.html). */
 .skip-link {
   position: absolute;
